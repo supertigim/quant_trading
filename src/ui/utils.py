@@ -1,10 +1,10 @@
-from nicegui import ui
+from nicegui import app, ui
 
 
 def check_auth():
     """Check if user is logged in, redirect to login page if not."""
-    user = ui.local_storage.get("user")
+    user = app.storage.user.get("user")
     if not user:
-        ui.open("/login")
+        ui.navigate.to("/login")
         return False
     return True
