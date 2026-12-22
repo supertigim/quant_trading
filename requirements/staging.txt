@@ -20,7 +20,7 @@ colorama==0.4.6 ; python_version >= "3.11" and python_version < "4.0" and (platf
 cryptography==44.0.3 ; python_version >= "3.11" and python_version < "4.0"
 curl-cffi==0.10.0 ; python_version >= "3.11" and python_version < "4.0"
 dnspython==2.7.0 ; python_version >= "3.11" and python_version < "4.0"
-docutils==0.21.2 ; python_version >= "3.11" and python_version < "4.0"
+docutils==0.23.2 ; python_version >= "3.11" and python_version < "4.0"
 ecdsa==0.19.1 ; python_version >= "3.11" and python_version < "4.0"
 email-validator==2.2.0 ; python_version >= "3.11" and python_version < "4.0"
 fastapi==0.109.2 ; python_version >= "3.11" and python_version < "4.0"
